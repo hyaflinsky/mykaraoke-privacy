@@ -1,0 +1,2 @@
+# mykaraoke-privacy
+マイカラオケ プライバシーポリシー
